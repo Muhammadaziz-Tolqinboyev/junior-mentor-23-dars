@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11-Dars Mentor Guide | Practical Mastery</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root { --pdp-cyan: #08E1F0; --pdp-dark: #083036; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--pdp-dark); color: white; overflow: hidden; }
+    .slide { display: none; height: 100vh; width: 100%; padding: 60px; flex-direction: column; justify-content: center; }
+    .slide.active { display: flex; animation: fadeIn 0.4s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    .m-card { background: rgba(255, 255, 255, 0.05); border-left: 4px solid var(--pdp-cyan); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+    .time-badge { background: var(--pdp-cyan); color: var(--pdp-dark); padding: 2px 10px; border-radius: 20px; font-weight: bold; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="fixed top-8 left-8 z-50 flex items-center gap-3">
+    <img src="./logo.png" alt="" width="100">
+  </div>
+  
+  <div id="slides">
+    <!-- Slide 1: Lesson Plan -->
+    <div class="slide active">
+      <h1 class="text-4xl font-extrabold mb-10 text-[#08E1F0]">DARS REJASI (YAKUNLASH) ⏱️</h1>
+      <div class="grid grid-cols-2 gap-6">
+        <div class="m-card">
+          <div class="flex justify-between items-center mb-2">
+            <span class="font-bold">Retro & Recap</span>
+            <span class="time-badge">10 min</span>
+          </div>
+          <p class="text-sm opacity-70">O'tgan darsdagi natijalarni tekshirish. Muammolarni hal qilish.</p>
+        </div>
+        <div class="m-card">
+          <div class="flex justify-between items-center mb-2">
+            <span class="font-bold">Services Section</span>
+            <span class="time-badge">20 min</span>
+          </div>
+          <p class="text-sm opacity-70">Grid yordamida kartochkalar yasashni ko'rsatish.</p>
+        </div>
+        <div class="m-card">
+          <div class="flex justify-between items-center mb-2">
+            <span class="font-bold">Contact & Footer</span>
+            <span class="time-badge">30 min</span>
+          </div>
+          <p class="text-sm opacity-70">Formalar va sayt pastki qismi (Semantic footer).</p>
+        </div>
+        <div class="m-card">
+          <div class="flex justify-between items-center mb-2">
+            <span class="font-bold">Polishing & Review</span>
+            <span class="time-badge">30 min</span>
+          </div>
+          <p class="text-sm opacity-70">Stillarni tekislash, ranglarni moslash va yakuniy ko'rik.</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 2: Common Issues -->
+    <div class="slide">
+      <h2 class="text-3xl font-bold mb-8 text-[#08E1F0]">KUTILADIGAN MUAMMOLAR (FAQS) 🚩</h2>
+      <div class="space-y-4">
+        <div class="m-card border-red-500">
+          <h4 class="font-bold text-red-400">1. Form elementlari tekis emas</h4>
+          <p class="text-sm opacity-70 italic">Maslahat: "Inputlarga display: block va width: 100% bering, konteynerga esa max-width qo'ying."</p>
+        </div>
+        <div class="m-card border-yellow-500">
+          <h4 class="font-bold text-yellow-400">2. Footer sayt tepasiga chiqib qoldi</h4>
+          <p class="text-sm opacity-70 italic">Maslahat: "Float yoki noto'g'ri position ishlatilganligini tekshiring. Clearfix yoki Flex-ni tushuntiring."</p>
+        </div>
+        <div class="m-card border-blue-500">
+          <h4 class="font-bold text-blue-400">3. Rasm va matnlar ustma-ust</h4>
+          <p class="text-sm opacity-70 italic">Maslahat: "Flex-direction yoki Grid columns-ni qayta ko'rib chiqing."</p>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Slide 3: Checklist -->
+    <div class="slide">
+      <h2 class="text-3xl font-bold mb-8 text-[#08E1F0]">YAKUNIY TEKSHIRUV (CHECKLIST) ✅</h2>
+      <div class="grid grid-cols-2 gap-8">
+        <ul class="space-y-4 text-lg">
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Barcha sectionlar bor (Header -> Footer)</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Ranglar kombinatsiyasi to'g'ri</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Tugmalar (Hover) effektiga ega</li>
+        </ul>
+        <ul class="space-y-4 text-lg">
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Shriftlar o'qilishi oson</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Bog'lanish formasi to'liq (Labels)</li>
+          <li class="flex items-center gap-3"><i data-lucide="check-square" class="text-green-500"></i> Loyiha Github/Vercel-ga tayyor</li>
+        </ul>
+      </div>
+    </div>
+    
+    <!-- Slide 4: Closing -->
+    <div class="slide items-center text-center">
+      <i data-lucide="award" class="w-24 h-24 text-[#08E1F0] mb-8 animate-bounce"></i>
+      <h2 class="text-5xl font-bold mb-6 italic">LOYIHA TAYYOR!</h2>
+      <p class="max-w-xl text-xl opacity-60">Mentor sifatida o'quvchilarga loyihaning ahamiyatini tushuntiring. Bu ularning portfoliosi uchun birinchi jiddiy qadamdir.</p>
+    </div>
+  </div>
+  
+  <!-- Controls -->
+  <div class="fixed bottom-12 left-0 w-full flex justify-center items-center gap-10 z-50">
+    <button onclick="nav(-1)" class="p-4 rounded-full border border-[#08E1F0] text-[#08E1F0] hover:bg-[#08E1F0] hover:text-[#083036] transition-all">
+      <i data-lucide="chevron-left"></i>
+    </button>
+    <button onclick="nav(1)" class="p-4 rounded-full border border-[#08E1F0] text-[#08E1F0] hover:bg-[#08E1F0] hover:text-[#083036] transition-all">
+      <i data-lucide="chevron-right"></i>
+    </button>
+  </div>
+  
+  <script>
+    let cur = 0;
+    const slides = document.querySelectorAll('.slide');
+    function nav(n) {
+      slides[cur].classList.remove('active');
+      cur = (cur + n + slides.length) % slides.length;
+      slides[cur].classList.add('active');
+      lucide.createIcons();
+    }
+    window.onload = () => lucide.createIcons();
+    document.addEventListener('keydown', (e) => {
+      if (e.key === "ArrowRight") nav(1);
+      if (e.key === "ArrowLeft") nav(-1);
+    });
+  </script>
+</body>
+</html>
